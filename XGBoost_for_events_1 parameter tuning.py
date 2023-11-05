@@ -96,19 +96,21 @@ if __name__ == '__main__':
             ACC_vaild_KFold_list.append(accuracy_score(label_vaild, label_vaild_pred))
             F1_Macro_vaild_KFold_list.append(f1_score(label_vaild, label_vaild_pred, average='macro'))
 
-
+        weight_valid_list = [0.25, 0.25, 0.5] #時間序列驗證 Time series forecasting using a weighted cross-validation evolutionary artificial neural network ensemble
         print("ACC_train_KFold_list = ",ACC_train_KFold_list)
-        print("train_mean_accuracy = ",sum(ACC_train_KFold_list)/len(ACC_train_KFold_list))
+        print("train_weight_accuracy = ", np.sum(np.array(ACC_train_KFold_list)*np.array(weight_valid_list)))
+        print()        
         print("ACC_vaild_KFold_list = ",ACC_vaild_KFold_list)
-        print("vaild_mean_accuracy = ",sum(ACC_vaild_KFold_list)/len(ACC_vaild_KFold_list))
+        print("vaild_weight_accuracy = ",np.sum(np.array(ACC_vaild_KFold_list)*np.array(weight_valid_list)))
         print()
         print("F1_Macro_train_KFold_list = ",F1_Macro_train_KFold_list)
-        print("train_mean_F1_Macro = ",sum(F1_Macro_train_KFold_list)/len(F1_Macro_train_KFold_list))
+        print("train_weight_F1_Macro = ",np.sum(np.array(F1_Macro_train_KFold_list)*np.array(weight_valid_list)))
+        print()
         print("F1_Macro_vaild_KFold_list = ",F1_Macro_vaild_KFold_list)
-        print("vaild_mean_F1_Macro = ",sum(F1_Macro_vaild_KFold_list)/len(F1_Macro_vaild_KFold_list))
+        print("vaild_weight_F1_Macro = ",np.sum(np.array(F1_Macro_vaild_KFold_list)*np.array(weight_valid_list)))
         print("-"*25)
         print('v'*50)
-        return sum(F1_Macro_vaild_KFold_list)/len(F1_Macro_vaild_KFold_list)
+        return np.sum(np.array(F1_Macro_vaild_KFold_list)*np.array(weight_valid_list))
 
         # 我感觉更常用的是Macro-F1。统计各个类别的TP、FP、FN、TN，分别计算各自的Precision和Recall，得到各自的F1值，然后取平均值得到Macro-F1
         # https://zhuanlan.zhihu.com/p/147663370该方法最简单，直接将不同类别的评估指标（Precision/ Recall/ F1-score）加起来求平均，给所有类别相同的权重。该方法能够平等看待每个类别，但是它的值会受稀有类别影响。
@@ -144,6 +146,25 @@ if __name__ == '__main__':
     print('Best trial parameters:', study.best_trial.params)
     print('Best score:', study.best_value)
 
+
+'''
+[I 2023-10-30 19:35:49,778] Trial 50 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+'''
 
 # https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.KFold.html
 # import numpy as np 
