@@ -1,0 +1,2213 @@
+    return func(**kwargs)
+  File "C:\Users\USER\anaconda3\envs\test\lib\site-packages\xgboost\training.py", line 185, in train
+    bst.update(dtrain, i, obj)
+  File "C:\Users\USER\anaconda3\envs\test\lib\site-packages\xgboost\core.py", line 1918, in update
+    _check_call(_LIB.XGBoosterUpdateOneIter(self.handle,
+KeyboardInterrupt
+^C
+(test) C:\Users\USER\Desktop\Prediction-and-Classification-of-Batted-Ball-Events-based-on-Baseball-Players-Batting-Information>python "XGBoost_for_events_1 parameter tuning.py"
+        level_0   index  game_year  zone  stand  ...  spray_angle  launch_speed  launch_angle  launch_speed_angle  events
+0             0      12       2019     4     -1  ...     4.554619          81.5            38                   3       0
+1             1      20       2019    14     -1  ...     5.176571          92.9             7                   4       1
+2             2      30       2019    14      1  ...     1.142577          73.2            29                   4       1
+3             3      35       2019     7      1  ...     5.385524          88.1             9                   4       1
+4             4      45       2019     9      1  ...    -15.22339          84.8             3                   2       0
+...         ...     ...        ...   ...    ...  ...          ...           ...           ...                 ...     ...
+387116   118985  773571       2022     6      1  ...     1.121781          89.9            38                   3       0
+387117   118986  773576       2022     4      1  ...   -17.392749         108.4             5                   4       1
+387118   118987  773583       2022     4      1  ...   -21.988488          86.9           -15                   2       0
+387119   118988  773586       2022     5     -1  ...    28.706064         104.5           -22                   2       0
+387120   118989  773588       2022     1      1  ...   -24.926026          73.1            -3                   2       0
+
+[387121 rows x 11 columns]
+data_2019to2022 Dataframe feature shape (387121, 6)
+data_2019to2022 Dataframe label shape (387121,)
+
+data_2019to2022 events percentage
+
+0    246749
+1     88947
+2     28175
+4     20838
+3      2412
+Name: events, dtype: int64
+data_2019to2022 events count
+
+0    0.637395
+1    0.229765
+2    0.072781
+4    0.053828
+3    0.006231
+Name: events, dtype: float64
+[I 2023-10-30 12:28:20,532] A new study created in memory with name: no-name-a65bcdf0-3ef3-4cd7-be25-d51ea381c745
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.7401492993408129, 0.7357629691671466, 0.7350148683092609]
+train_weight_accuracy =  0.7364855012816203
+
+ACC_vaild_KFold_list =  [0.7258587013481969, 0.7214255350527896, 0.719287335070174]
+vaild_weight_accuracy =  0.7214647266353336
+
+F1_Macro_train_KFold_list =  [0.7373593271291352, 0.7330078122327605, 0.7322772753880221]
+train_weight_F1_Macro =  0.733730422534485
+
+F1_Macro_vaild_KFold_list =  [0.559431225246246, 0.5577130404395594, 0.5491317912369673]
+vaild_weight_F1_Macro =  0.553851962039935
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 12:33:08,720] Trial 0 finished with value: 0.553851962039935 and parameters: {'n_estimators': 300, 'max_depth': 2, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 3}. Best is trial 0 with value: 0.553851962039935.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.7455188370367136, 0.7414081557870491, 0.7396783253091664]
+train_weight_accuracy =  0.741570910860524
+
+ACC_vaild_KFold_list =  [0.7308608451241008, 0.7244792615534098, 0.7242541390032776]
+vaild_weight_accuracy =  0.7259620961710165
+
+F1_Macro_train_KFold_list =  [0.7429955089868215, 0.7388972622166347, 0.7371701565195538]
+train_weight_F1_Macro =  0.7390582710606409
+
+F1_Macro_vaild_KFold_list =  [0.5604000646182749, 0.5578347130862262, 0.5506723524456423]
+vaild_weight_F1_Macro =  0.5548948706489464
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 12:36:00,497] Trial 1 finished with value: 0.5548948706489464 and parameters: {'n_estimators': 200, 'max_depth': 2, 'learning_rate': 0.3, 'colsample_bytree': 0.6000000000000001, 'min_child_weight': 1}. Best is trial 1 with value: 0.5548948706489464.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.699512521645494, 0.6984934303512538, 0.6968894553006703]
+train_weight_accuracy =  0.6979462156495221
+
+ACC_vaild_KFold_list =  [0.681839836120242, 0.6713079839332344, 0.6692495167661148]
+vaild_weight_accuracy =  0.6729117133964265
+
+F1_Macro_train_KFold_list =  [0.6951566451395681, 0.6941698690390687, 0.6922854202509074]
+train_weight_F1_Macro =  0.693474338670113
+
+F1_Macro_vaild_KFold_list =  [0.5211112308310586, 0.5161698916394086, 0.5072209792931868]
+vaild_weight_F1_Macro =  0.5129307702642102
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 12:40:51,543] Trial 2 finished with value: 0.5129307702642102 and parameters: {'n_estimators': 250, 'max_depth': 3, 'learning_rate': 0.05, 'colsample_bytree': 0.4, 'min_child_weight': 5}. Best is trial 1 with value: 0.5548948706489464.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8717160693237875, 0.8574862587028216, 0.8368486264514302]
+train_weight_accuracy =  0.8507248952323674
+
+ACC_vaild_KFold_list =  [0.7797389357343624, 0.7802010948303534, 0.791671569039415]
+vaild_weight_accuracy =  0.7858207921608864
+
+F1_Macro_train_KFold_list =  [0.8703674870415989, 0.8559684894948407, 0.8350718065872285]
+train_weight_F1_Macro =  0.8491198974277241
+
+F1_Macro_vaild_KFold_list =  [0.5791904401573778, 0.586032377688751, 0.5901586540890452]
+vaild_weight_F1_Macro =  0.5863850315060548
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 12:51:52,949] Trial 3 finished with value: 0.5863850315060548 and parameters: {'n_estimators': 300, 'max_depth': 5, 'learning_rate': 0.3, 'colsample_bytree': 0.8, 'min_child_weight': 2}. Best is trial 3 with value: 0.5863850315060548.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.7174633663654487, 0.7144385698581375, 0.7139384499197583]
+train_weight_accuracy =  0.7149447090157757
+
+ACC_vaild_KFold_list =  [0.6931542089466914, 0.686429135326931, 0.6837045129842844]
+vaild_weight_accuracy =  0.6867480925605478
+
+F1_Macro_train_KFold_list =  [0.713524859248911, 0.7105957379462235, 0.7102292967866488]
+train_weight_F1_Macro =  0.711144797692108
+
+F1_Macro_vaild_KFold_list =  [0.5406638945097868, 0.536719649575822, 0.5270271269734152]
+vaild_weight_F1_Macro =  0.5328594495081098
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 12:58:00,946] Trial 4 finished with value: 0.5328594495081098 and parameters: {'n_estimators': 250, 'max_depth': 3, 'learning_rate': 0.05, 'colsample_bytree': 1.0, 'min_child_weight': 3}. Best is trial 3 with value: 0.5863850315060548.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9620727288601737, 0.951481966183322, 0.9312187293495705]
+train_weight_accuracy =  0.9439980384356592
+
+ACC_vaild_KFold_list =  [0.7755943023200419, 0.7774596812672965, 0.7914614673501975]
+vaild_weight_accuracy =  0.7839942295719333
+
+F1_Macro_train_KFold_list =  [0.9620265515444724, 0.9513548631605886, 0.9308637930699886]
+train_weight_F1_Macro =  0.9437772502112596
+
+F1_Macro_vaild_KFold_list =  [0.5732289889363446, 0.5757170474322596, 0.5799904940279875]
+vaild_weight_F1_Macro =  0.5772317561061449
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 13:15:20,473] Trial 5 finished with value: 0.5772317561061449 and parameters: {'n_estimators': 250, 'max_depth': 10, 'learning_rate': 0.25, 'colsample_bytree': 0.6000000000000001, 'min_child_weight': 5}. Best is trial 3 with value: 0.5863850315060548.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9154843497620815, 0.8998272522640423, 0.8763051071462287]
+train_weight_accuracy =  0.8919804540796452
+
+ACC_vaild_KFold_list =  [0.7803106093087514, 0.7823872853932974, 0.7914782754853349]
+vaild_weight_accuracy =  0.7864136114181797
+
+F1_Macro_train_KFold_list =  [0.9148487619692316, 0.8989370417304678, 0.8750704566036355]
+train_weight_F1_Macro =  0.8909816792267427
+
+F1_Macro_vaild_KFold_list =  [0.5769125207204664, 0.5854777534277719, 0.5895192103349143]
+vaild_weight_F1_Macro =  0.5853571737045167
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 13:24:14,488] Trial 6 finished with value: 0.5853571737045167 and parameters: {'n_estimators': 150, 'max_depth': 8, 'learning_rate': 0.25, 'colsample_bytree': 0.8, 'min_child_weight': 2}. Best is trial 3 with value: 0.5863850315060548.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.748123572124969, 0.7450745956132545, 0.7429056924384028]
+train_weight_accuracy =  0.7447523881537572
+
+ACC_vaild_KFold_list =  [0.7330046210280596, 0.7299360626013932, 0.7275905538280528]
+vaild_weight_accuracy =  0.7295304478213895
+
+F1_Macro_train_KFold_list =  [0.7457739586304971, 0.7427236204374943, 0.740485816096084]
+train_weight_F1_Macro =  0.7423673028150399
+
+F1_Macro_vaild_KFold_list =  [0.5623472832259039, 0.562715016559481, 0.5545623717228558]
+vaild_weight_F1_Macro =  0.5585467608077741
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 13:27:16,211] Trial 7 finished with value: 0.5585467608077741 and parameters: {'n_estimators': 200, 'max_depth': 2, 'learning_rate': 0.3, 'colsample_bytree': 0.8, 'min_child_weight': 4}. Best is trial 3 with value: 0.5863850315060548.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.7787604953362145, 0.7716484321834267, 0.7633885584820165]
+train_weight_accuracy =  0.7692965111209185
+
+ACC_vaild_KFold_list =  [0.7460816540422086, 0.7385767205406484, 0.7371964030590806]
+vaild_weight_accuracy =  0.7397627951752546
+
+F1_Macro_train_KFold_list =  [0.7767911443170142, 0.7696846334182463, 0.7614387119799993]
+train_weight_F1_Macro =  0.7673383004238148
+
+F1_Macro_vaild_KFold_list =  [0.5727067019596159, 0.5696084505319636, 0.5617395408568957]
+vaild_weight_F1_Macro =  0.5664485585513428
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 13:32:54,192] Trial 8 finished with value: 0.5664485585513428 and parameters: {'n_estimators': 150, 'max_depth': 5, 'learning_rate': 0.1, 'colsample_bytree': 0.8, 'min_child_weight': 5}. Best is trial 3 with value: 0.5863850315060548.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8524730431745755, 0.8369031042244673, 0.8171811573680733]
+train_weight_accuracy =  0.8309346155337973
+
+ACC_vaild_KFold_list =  [0.7521318660378258, 0.7519975014964995, 0.7568955374401211]
+vaild_weight_accuracy =  0.7544801106036418
+
+F1_Macro_train_KFold_list =  [0.8511616074912485, 0.8354307783951651, 0.8154284263357964]
+train_weight_F1_Macro =  0.8293623096395015
+
+F1_Macro_vaild_KFold_list =  [0.5562646043800399, 0.565346907572373, 0.5651669333575822]
+vaild_weight_F1_Macro =  0.5629863446668943
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 13:38:37,489] Trial 9 finished with value: 0.5629863446668943 and parameters: {'n_estimators': 100, 'max_depth': 9, 'learning_rate': 0.2, 'colsample_bytree': 0.4, 'min_child_weight': 3}. Best is trial 3 with value: 0.5863850315060548.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.7849216396734623, 0.7792262995341046, 0.7683458415935052]
+train_weight_accuracy =  0.7752099055986443
+
+ACC_vaild_KFold_list =  [0.7464627697584679, 0.7442677562918044, 0.7410706782082528]
+vaild_weight_accuracy =  0.7432179706166945
+
+F1_Macro_train_KFold_list =  [0.7831537855859478, 0.7774896799588402, 0.7665166595946562]
+train_weight_F1_Macro =  0.7734191961835251
+
+F1_Macro_vaild_KFold_list =  [0.5732889312515133, 0.5733775321619848, 0.5647320033466454]
+vaild_weight_F1_Macro =  0.5690326175266972
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 13:41:10,556] Trial 10 finished with value: 0.5690326175266972 and parameters: {'n_estimators': 50, 'max_depth': 6, 'learning_rate': 0.2, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 3 with value: 0.5863850315060548.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8866285414938665, 0.8719510024603465, 0.8505251109223072]
+train_weight_accuracy =  0.8649074414497069
+
+ACC_vaild_KFold_list =  [0.7759754180363013, 0.7802791730647443, 0.7898226741743004]
+vaild_weight_accuracy =  0.7839749848624116
+
+F1_Macro_train_KFold_list =  [0.8855085262692745, 0.8706387848015668, 0.8489692966533937]
+train_weight_F1_Macro =  0.8635214760944072
+
+F1_Macro_vaild_KFold_list =  [0.5791682084203995, 0.5873269954188738, 0.5874605651175315]
+vaild_weight_F1_Macro =  0.5853540835185841
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 13:48:58,621] Trial 11 finished with value: 0.5853540835185841 and parameters: {'n_estimators': 150, 'max_depth': 7, 'learning_rate': 0.25, 'colsample_bytree': 0.8, 'min_child_weight': 2}. Best is trial 3 with value: 0.5863850315060548.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8944747602625107, 0.8797340731822227, 0.8544510525818937]
+train_weight_accuracy =  0.8707777346521302
+
+ACC_vaild_KFold_list =  [0.7796912962698299, 0.7795851443146032, 0.7850911841331204]
+vaild_weight_accuracy =  0.7823647022126685
+
+F1_Macro_train_KFold_list =  [0.8935472726713101, 0.8785971869378262, 0.853068728470889]
+train_weight_F1_Macro =  0.8695704791377286
+
+F1_Macro_vaild_KFold_list =  [0.5797084667842122, 0.5863715569991118, 0.5886908516650184]
+vaild_weight_F1_Macro =  0.5858654317783403
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 13:54:58,269] Trial 12 finished with value: 0.5858654317783403 and parameters: {'n_estimators': 100, 'max_depth': 8, 'learning_rate': 0.25, 'colsample_bytree': 0.8, 'min_child_weight': 2}. Best is trial 3 with value: 0.5863850315060548.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.7710103170792043, 0.7628581898131184, 0.7555815160955348]
+train_weight_accuracy =  0.7612578847708481
+
+ACC_vaild_KFold_list =  [0.7357200705064075, 0.7262143334287623, 0.7242625430708463]
+vaild_weight_accuracy =  0.7276148725192155
+
+F1_Macro_train_KFold_list =  [0.7690165103148584, 0.7608734666272442, 0.7535319742597386]
+train_weight_F1_Macro =  0.759238481365395
+
+F1_Macro_vaild_KFold_list =  [0.56280346745594, 0.5608733294937247, 0.5506264224337839]
+vaild_weight_F1_Macro =  0.5562324104543082
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 13:56:46,965] Trial 13 finished with value: 0.5562324104543082 and parameters: {'n_estimators': 50, 'max_depth': 5, 'learning_rate': 0.3, 'colsample_bytree': 0.6000000000000001, 'min_child_weight': 2}. Best is trial 3 with value: 0.5863850315060548.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8637097830357533, 0.8506873265979166, 0.8304281129047484]
+train_weight_accuracy =  0.8438133338607916
+
+ACC_vaild_KFold_list =  [0.7745224143680625, 0.7736164970633909, 0.7810152113622993]
+vaild_weight_accuracy =  0.777542333539013
+
+F1_Macro_train_KFold_list =  [0.862409329052136, 0.8492298399836997, 0.8288439321413561]
+train_weight_F1_Macro =  0.842331758329637
+
+F1_Macro_vaild_KFold_list =  [0.5843985862407978, 0.5867440457687977, 0.5879713381433316]
+vaild_weight_F1_Macro =  0.5867713270740647
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 14:02:02,119] Trial 14 finished with value: 0.5867713270740647 and parameters: {'n_estimators': 100, 'max_depth': 7, 'learning_rate': 0.25, 'colsample_bytree': 0.8, 'min_child_weight': 2}. Best is trial 14 with value: 0.5867713270740647.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8567075566420744, 0.8414699261896037, 0.8251121023317285]
+train_weight_accuracy =  0.8371004218737838
+
+ACC_vaild_KFold_list =  [0.7774284217045401, 0.7750652820793101, 0.7839734431464829]
+vaild_weight_accuracy =  0.780110147519204
+
+F1_Macro_train_KFold_list =  [0.8552019866397715, 0.839841902667368, 0.8232990717591914]
+train_weight_F1_Macro =  0.8354105082063805
+
+F1_Macro_vaild_KFold_list =  [0.5785295280328391, 0.5854218969940946, 0.5870727810272227]
+vaild_weight_F1_Macro =  0.5845242467703448
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 14:14:35,986] Trial 15 finished with value: 0.5845242467703448 and parameters: {'n_estimators': 300, 'max_depth': 6, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 0.6000000000000001, 'min_child_weight': 1}. Best is trial 14 with value: 0.5867713270740647.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.7911439006999316, 0.7804763649688531, 0.7730104786179552]
+train_weight_accuracy =  0.7794103057261738
+
+ACC_vaild_KFold_list =  [0.7548473155161736, 0.750045545636728, 0.7521220270610975]
+vaild_weight_accuracy =  0.7522842288187741
+
+F1_Macro_train_KFold_list =  [0.789409362048925, 0.7787815518858409, 0.7712936214955406]
+train_weight_F1_Macro =  0.7776945392314618
+
+F1_Macro_vaild_KFold_list =  [0.5774786171239742, 0.576152862799289, 0.5702190244985277]
+vaild_weight_F1_Macro =  0.5735173822300796
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 14:17:53,097] Trial 16 finished with value: 0.5735173822300796 and parameters: {'n_estimators': 100, 'max_depth': 4, 'learning_rate': 0.3, 'colsample_bytree': 1.0, 'min_child_weight': 4}. Best is trial 14 with value: 0.5867713270740647.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8902373364764774, 0.8743673768518034, 0.8537064570943076]
+train_weight_accuracy =  0.868004406879224
+
+ACC_vaild_KFold_list =  [0.7780477347434614, 0.7817626595181706, 0.7900663921337927]
+vaild_weight_accuracy =  0.7849857946323043
+
+F1_Macro_train_KFold_list =  [0.88915156465592, 0.8731534344015988, 0.8522070175896772]
+train_weight_F1_Macro =  0.8666797585592183
+
+F1_Macro_vaild_KFold_list =  [0.5808331755892661, 0.588053219781527, 0.5904964521390144]
+vaild_weight_F1_Macro =  0.5874698249122055
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 14:28:16,170] Trial 17 finished with value: 0.5874698249122055 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.2, 'colsample_bytree': 0.8, 'min_child_weight': 2}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8395221256966575, 0.8262011202428938, 0.809411875767016]
+train_weight_accuracy =  0.8211367493683959
+
+ACC_vaild_KFold_list =  [0.7655661950359678, 0.7627202456861776, 0.765223968400706]
+vaild_weight_accuracy =  0.7646835943808894
+
+F1_Macro_train_KFold_list =  [0.8381848013856926, 0.824733366958948, 0.8078153551167203]
+train_weight_F1_Macro =  0.8196372196445203
+
+F1_Macro_vaild_KFold_list =  [0.576172724687012, 0.5813348740139793, 0.5771609953260388]
+vaild_weight_F1_Macro =  0.5779573973382672
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 14:33:11,697] Trial 18 finished with value: 0.5779573973382672 and parameters: {'n_estimators': 100, 'max_depth': 7, 'learning_rate': 0.2, 'colsample_bytree': 0.6000000000000001, 'min_child_weight': 3}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9581059646978362, 0.9452839868083547, 0.9203601434909846]
+train_weight_accuracy =  0.93602755962204
+
+ACC_vaild_KFold_list =  [0.777642799294936, 0.7798627558146596, 0.7914446592150601]
+vaild_weight_accuracy =  0.785098718384929
+
+F1_Macro_train_KFold_list =  [0.9579865622132445, 0.9450396898155944, 0.9198027598067122]
+train_weight_F1_Macro =  0.9356579429105658
+
+F1_Macro_vaild_KFold_list =  [0.5738014110195303, 0.5817597337752174, 0.586511837182641]
+vaild_weight_F1_Macro =  0.5821462047900074
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 14:49:35,158] Trial 19 finished with value: 0.5821462047900074 and parameters: {'n_estimators': 200, 'max_depth': 10, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.800649001033163, 0.7890174318169921, 0.7730269989615784]
+train_weight_accuracy =  0.783930107693328
+
+ACC_vaild_KFold_list =  [0.7357915297032062, 0.7251559395847973, 0.723875955962686]
+vaild_weight_accuracy =  0.7271748453033439
+
+F1_Macro_train_KFold_list =  [0.7986630974859982, 0.7868765125068814, 0.7706969474594682]
+train_weight_F1_Macro =  0.7817333762279539
+
+F1_Macro_vaild_KFold_list =  [0.5665516718234305, 0.5608909970939534, 0.5530211028329234]
+vaild_weight_F1_Macro =  0.5583712186458076
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 14:52:40,886] Trial 20 finished with value: 0.5583712186458076 and parameters: {'n_estimators': 50, 'max_depth': 8, 'learning_rate': 0.1, 'colsample_bytree': 0.8, 'min_child_weight': 4}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9210546994368534, 0.9079935088729519, 0.8831020485226093]
+train_weight_accuracy =  0.898813076338756
+
+ACC_vaild_KFold_list =  [0.7771902243818779, 0.7811553843617972, 0.7938398184721405]
+vaild_weight_accuracy =  0.786506311421989
+
+F1_Macro_train_KFold_list =  [0.9204882064912404, 0.9072196040624213, 0.881897018660973]
+train_weight_F1_Macro =  0.897875461968902
+
+F1_Macro_vaild_KFold_list =  [0.5700857632977672, 0.5807099722829785, 0.5873755170223859]
+vaild_weight_F1_Macro =  0.5813866924063793
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 15:08:08,241] Trial 21 finished with value: 0.5813866924063793 and parameters: {'n_estimators': 300, 'max_depth': 7, 'learning_rate': 0.25, 'colsample_bytree': 0.8, 'min_child_weight': 2}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8114433724771176, 0.8014427053342407, 0.7906978665156236]
+train_weight_accuracy =  0.7985704527106514
+
+ACC_vaild_KFold_list =  [0.7687342194273736, 0.7661123112024916, 0.7712748970501723]
+vaild_weight_accuracy =  0.7693490811825525
+
+F1_Macro_train_KFold_list =  [0.8096259797801553, 0.799603682416753, 0.7888944240272725]
+train_weight_F1_Macro =  0.7967546275628633
+
+F1_Macro_vaild_KFold_list =  [0.5861391171754698, 0.5846203989450348, 0.581078839151827]
+vaild_weight_F1_Macro =  0.5832292986060397
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 15:15:32,013] Trial 22 finished with value: 0.5832292986060397 and parameters: {'n_estimators': 250, 'max_depth': 4, 'learning_rate': 0.2, 'colsample_bytree': 0.8, 'min_child_weight': 2}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8731421254056256, 0.8594524420248129, 0.8389856509015388]
+train_weight_accuracy =  0.852641467308379
+
+ACC_vaild_KFold_list =  [0.7791910818922395, 0.7787783358925644, 0.7886629128498193]
+vaild_weight_accuracy =  0.7838238108711106
+
+F1_Macro_train_KFold_list =  [0.8718601555822149, 0.8580228493589571, 0.8372466194477799]
+train_weight_F1_Macro =  0.8510940609591829
+
+F1_Macro_vaild_KFold_list =  [0.5805535656083827, 0.5841488502862251, 0.5887587087042535]
+vaild_weight_F1_Macro =  0.5855549583257786
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 15:24:24,887] Trial 23 finished with value: 0.5855549583257786 and parameters: {'n_estimators': 200, 'max_depth': 6, 'learning_rate': 0.25, 'colsample_bytree': 0.8, 'min_child_weight': 2}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.827831376144119, 0.8157880961105586, 0.8003127065042953]
+train_weight_accuracy =  0.811061221315817
+
+ACC_vaild_KFold_list =  [0.7705206993473394, 0.7722718163599928, 0.7732246407261114]
+vaild_weight_accuracy =  0.7723104492898887
+
+F1_Macro_train_KFold_list =  [0.8262050321305253, 0.8140307265597289, 0.7985861167077759]
+train_weight_F1_Macro =  0.8093519980264515
+
+F1_Macro_vaild_KFold_list =  [0.581763954077248, 0.5860086534784104, 0.5824652132205477]
+vaild_weight_F1_Macro =  0.5831757584991885
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 15:29:40,452] Trial 24 finished with value: 0.5831757584991885 and parameters: {'n_estimators': 150, 'max_depth': 5, 'learning_rate': 0.3, 'colsample_bytree': 0.6000000000000001, 'min_child_weight': 1}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9574074882495889, 0.9448693922420562, 0.921239261776645]
+train_weight_accuracy =  0.9361888510112337
+
+ACC_vaild_KFold_list =  [0.780834643418608, 0.7811033322055366, 0.7943524665938314]
+vaild_weight_accuracy =  0.7876607272029519
+
+F1_Macro_train_KFold_list =  [0.9573123581450341, 0.9446563431183769, 0.9206788944816043]
+train_weight_F1_Macro =  0.935831622556655
+
+F1_Macro_vaild_KFold_list =  [0.57524666946582, 0.5794950128578839, 0.5855579674823641]
+vaild_weight_F1_Macro =  0.581464404322108
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 15:49:35,786] Trial 25 finished with value: 0.581464404322108 and parameters: {'n_estimators': 300, 'max_depth': 9, 'learning_rate': 0.2, 'colsample_bytree': 0.8, 'min_child_weight': 2}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9209935827476318, 0.9069884311364708, 0.8827303407910885]
+train_weight_accuracy =  0.8983606738665699
+
+ACC_vaild_KFold_list =  [0.7784050307274546, 0.7807476424710894, 0.7937221615261787]
+vaild_weight_accuracy =  0.7866492490627254
+
+F1_Macro_train_KFold_list =  [0.9204373563026331, 0.906202604956252, 0.8815485442862029]
+train_weight_F1_Macro =  0.8974342624578227
+
+F1_Macro_vaild_KFold_list =  [0.5766480108315382, 0.5858454404351658, 0.5887570495641566]
+vaild_weight_F1_Macro =  0.5850018875987544
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 16:03:47,834] Trial 26 finished with value: 0.5850018875987544 and parameters: {'n_estimators': 250, 'max_depth': 7, 'learning_rate': 0.25, 'colsample_bytree': 1.0, 'min_child_weight': 3}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.7852854294902577, 0.7788263623514631, 0.7699530350231285]
+train_weight_accuracy =  0.7760044654719944
+
+ACC_vaild_KFold_list =  [0.751250535943976, 0.7522751129965559, 0.7488192285065972]
+vaild_weight_accuracy =  0.7502910264884315
+
+F1_Macro_train_KFold_list =  [0.7835086511301055, 0.7769881277627453, 0.76815039388063]
+train_weight_F1_Macro =  0.7741993916635277
+
+F1_Macro_vaild_KFold_list =  [0.5755184523689578, 0.577664277907701, 0.5675317205588178]
+vaild_weight_F1_Macro =  0.5720615428485736
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 16:06:47,829] Trial 27 finished with value: 0.5720615428485736 and parameters: {'n_estimators': 100, 'max_depth': 4, 'learning_rate': 0.3, 'colsample_bytree': 0.8, 'min_child_weight': 2}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8493037062906535, 0.8370496780610376, 0.8191624185783064]
+train_weight_accuracy =  0.8311695553770759
+
+ACC_vaild_KFold_list =  [0.7747129722261922, 0.7749785284855425, 0.7800235313891923]
+vaild_weight_accuracy =  0.7774346408725299
+
+F1_Macro_train_KFold_list =  [0.8478176194628135, 0.8354966233048028, 0.8174173392360811]
+train_weight_F1_Macro =  0.8295372303099446
+
+F1_Macro_vaild_KFold_list =  [0.5768161029935792, 0.586530284248171, 0.5866883920833732]
+vaild_weight_F1_Macro =  0.5841807928521241
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 16:15:11,262] Trial 28 finished with value: 0.5841807928521241 and parameters: {'n_estimators': 200, 'max_depth': 6, 'learning_rate': 0.2, 'colsample_bytree': 0.6000000000000001, 'min_child_weight': 1}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.6708691666302877, 0.668948332722609, 0.6682006985745303]
+train_weight_accuracy =  0.6690547241254894
+
+ACC_vaild_KFold_list =  [0.6441331999428327, 0.6388794905828974, 0.6362299352886798]
+vaild_weight_accuracy =  0.6388681402757724
+
+F1_Macro_train_KFold_list =  [0.665924702701801, 0.6640491688758419, 0.6630419796195854]
+train_weight_F1_Macro =  0.6640144577042034
+
+F1_Macro_vaild_KFold_list =  [0.5020788536764471, 0.4993831923796893, 0.49006328042487135]
+vaild_weight_F1_Macro =  0.49539715172646975
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 16:17:51,079] Trial 29 finished with value: 0.49539715172646975 and parameters: {'n_estimators': 300, 'max_depth': 1, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 3}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8923531380509597, 0.8785342616342983, 0.8533866704427452]
+train_weight_accuracy =  0.869415185142687
+
+ACC_vaild_KFold_list =  [0.7745938735648611, 0.7735210681102465, 0.7789057904025548]
+vaild_weight_accuracy =  0.7764816306200544
+
+F1_Macro_train_KFold_list =  [0.8914791920706546, 0.877475414869469, 0.8521403164701656]
+train_weight_F1_Macro =  0.8683088099701137
+
+F1_Macro_vaild_KFold_list =  [0.5867784890743829, 0.5874324090867986, 0.5856103581492926]
+vaild_weight_F1_Macro =  0.5863579036149417
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 16:28:58,335] Trial 30 finished with value: 0.5863579036149417 and parameters: {'n_estimators': 150, 'max_depth': 9, 'learning_rate': 0.1, 'colsample_bytree': 1.0, 'min_child_weight': 3}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8923531380509597, 0.8785342616342983, 0.8533866704427452]
+train_weight_accuracy =  0.869415185142687
+
+ACC_vaild_KFold_list =  [0.7745938735648611, 0.7735210681102465, 0.7789057904025548]
+vaild_weight_accuracy =  0.7764816306200544
+
+F1_Macro_train_KFold_list =  [0.8914791920706546, 0.877475414869469, 0.8521403164701656]
+train_weight_F1_Macro =  0.8683088099701137
+
+F1_Macro_vaild_KFold_list =  [0.5867784890743829, 0.5874324090867986, 0.5856103581492926]
+vaild_weight_F1_Macro =  0.5863579036149417
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 16:40:05,164] Trial 31 finished with value: 0.5863579036149417 and parameters: {'n_estimators': 150, 'max_depth': 9, 'learning_rate': 0.1, 'colsample_bytree': 1.0, 'min_child_weight': 3}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8653773955559436, 0.8502978589750301, 0.8271535447937317]
+train_weight_accuracy =  0.8424955860296093
+
+ACC_vaild_KFold_list =  [0.771854604354247, 0.7701984054689466, 0.7736700563072527]
+vaild_weight_accuracy =  0.7723482806094247
+
+F1_Macro_train_KFold_list =  [0.8641583398431545, 0.848966916746132, 0.8257287393082546]
+train_weight_F1_Macro =  0.8411456838014489
+
+F1_Macro_vaild_KFold_list =  [0.5850740852111924, 0.5869089020299002, 0.5855532598553528]
+vaild_weight_F1_Macro =  0.5857723767379496
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 16:49:58,947] Trial 32 finished with value: 0.5857723767379496 and parameters: {'n_estimators': 150, 'max_depth': 8, 'learning_rate': 0.1, 'colsample_bytree': 1.0, 'min_child_weight': 3}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8303720842246184, 0.816177563733445, 0.7966628905881242]
+train_weight_accuracy =  0.8099688572835779
+
+ACC_vaild_KFold_list =  [0.7447239293030347, 0.7365033096496022, 0.7350533658290612]
+vaild_weight_accuracy =  0.7378334926526898
+
+F1_Macro_train_KFold_list =  [0.8287471326263891, 0.8143426344127944, 0.7947680484874755]
+train_weight_F1_Macro =  0.8081564660035336
+
+F1_Macro_vaild_KFold_list =  [0.5714590149419715, 0.566512300124905, 0.5593547598694089]
+vaild_weight_F1_Macro =  0.5641702087014235
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 16:56:53,654] Trial 33 finished with value: 0.5641702087014235 and parameters: {'n_estimators': 100, 'max_depth': 9, 'learning_rate': 0.05, 'colsample_bytree': 0.8, 'min_child_weight': 2}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8586400081488919, 0.8421797623409936, 0.8249268384782403]
+train_weight_accuracy =  0.8376683618615914
+
+ACC_vaild_KFold_list =  [0.7688056786241723, 0.7678734091559742, 0.7775359273888562]
+vaild_weight_accuracy =  0.7729377356394648
+
+F1_Macro_train_KFold_list =  [0.8572456493361672, 0.8406300746526579, 0.8231303048590263]
+train_weight_F1_Macro =  0.8360340834267195
+
+F1_Macro_vaild_KFold_list =  [0.5673482587832686, 0.5765445929708823, 0.5814243501442004]
+vaild_weight_F1_Macro =  0.576685388010638
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 17:05:42,542] Trial 34 finished with value: 0.576685388010638 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.25, 'colsample_bytree': 0.4, 'min_child_weight': 4}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9631844705403007, 0.9527299377061195, 0.9285530539035212]
+train_weight_accuracy =  0.9432551290133656
+
+ACC_vaild_KFold_list =  [0.7766661902720213, 0.7792728313770398, 0.7929910076477015]
+vaild_weight_accuracy =  0.7854802592361161
+
+F1_Macro_train_KFold_list =  [0.9631159597115737, 0.9525723130502985, 0.9280930071808591]
+train_weight_F1_Macro =  0.9429685717808975
+
+F1_Macro_vaild_KFold_list =  [0.5725576414838229, 0.5802565521027777, 0.5845687938245813]
+vaild_weight_F1_Macro =  0.5804879453089409
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 17:26:03,150] Trial 35 finished with value: 0.5804879453089409 and parameters: {'n_estimators': 250, 'max_depth': 10, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 2}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9229784199880677, 0.9100120399937183, 0.8844307561597281]
+train_weight_accuracy =  0.9004629930753105
+
+ACC_vaild_KFold_list =  [0.7804535277023487, 0.7808864482211175, 0.7926800571476594]
+vaild_weight_accuracy =  0.7866750225546963
+
+F1_Macro_train_KFold_list =  [0.9224565601605637, 0.9092879768921571, 0.8832996541531246]
+train_weight_F1_Macro =  0.8995859613397426
+
+F1_Macro_vaild_KFold_list =  [0.5768582414782976, 0.5833219582752083, 0.5896654419037297]
+vaild_weight_F1_Macro =  0.5848777708902413
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 17:35:02,013] Trial 36 finished with value: 0.5848777708902413 and parameters: {'n_estimators': 150, 'max_depth': 8, 'learning_rate': 0.3, 'colsample_bytree': 0.8, 'min_child_weight': 3}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.7103854716898764, 0.7094613411506047, 0.7064865949211744]
+train_weight_accuracy =  0.7082050006707075
+
+ACC_vaild_KFold_list =  [0.6870325377542756, 0.679896589716229, 0.6767291369022607]
+vaild_weight_accuracy =  0.6800968503187566
+
+F1_Macro_train_KFold_list =  [0.7065306377774327, 0.7056503205417173, 0.7025884754358671]
+train_weight_F1_Macro =  0.7043394772977211
+
+F1_Macro_vaild_KFold_list =  [0.5327876599981305, 0.5286654436661837, 0.5194097812548146]
+vaild_weight_F1_Macro =  0.5250681665434859
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 17:40:21,257] Trial 37 finished with value: 0.5250681665434859 and parameters: {'n_estimators': 250, 'max_depth': 3, 'learning_rate': 0.05, 'colsample_bytree': 0.6000000000000001, 'min_child_weight': 1}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8122349791184645, 0.800850128252107, 0.7866645426224865]
+train_weight_accuracy =  0.7966035481538861
+
+ACC_vaild_KFold_list =  [0.7609689867085894, 0.7624773356236282, 0.7613496932515338]
+vaild_weight_accuracy =  0.7615364272088213
+
+F1_Macro_train_KFold_list =  [0.8106190428585991, 0.799161606554299, 0.7850396479654178]
+train_weight_F1_Macro =  0.7949649863359334
+
+F1_Macro_vaild_KFold_list =  [0.5831110658944638, 0.5821202370443493, 0.5778633529468756]
+vaild_weight_F1_Macro =  0.580239502208141
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 17:44:30,084] Trial 38 finished with value: 0.580239502208141 and parameters: {'n_estimators': 100, 'max_depth': 5, 'learning_rate': 0.25, 'colsample_bytree': 1.0, 'min_child_weight': 3}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8822048573216339, 0.8653844945820028, 0.8465389880109506]
+train_weight_accuracy =  0.8601668319813844
+
+ACC_vaild_KFold_list =  [0.7790243437663761, 0.7783966200799868, 0.7908983948230944]
+vaild_weight_accuracy =  0.7848044383731378
+
+F1_Macro_train_KFold_list =  [0.8810200830053196, 0.864011877627744, 0.8448727487319703]
+train_weight_F1_Macro =  0.8586943645242511
+
+F1_Macro_vaild_KFold_list =  [0.5771463963874423, 0.580764968434886, 0.5908262984709358]
+vaild_weight_F1_Macro =  0.58489099044105
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 17:53:23,048] Trial 39 finished with value: 0.58489099044105 and parameters: {'n_estimators': 200, 'max_depth': 6, 'learning_rate': 0.3, 'colsample_bytree': 0.8, 'min_child_weight': 2}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.7633241658299501, 0.7530293671151128, 0.7450427168885113]
+train_weight_accuracy =  0.7516097416805214
+
+ACC_vaild_KFold_list =  [0.7209041970368253, 0.7172006350363064, 0.7158668795697117]
+vaild_weight_accuracy =  0.7174596478031388
+
+F1_Macro_train_KFold_list =  [0.7614239433119868, 0.750981936709961, 0.7427235342102687]
+train_weight_F1_Macro =  0.7494632371106213
+
+F1_Macro_vaild_KFold_list =  [0.5457681841040012, 0.5450855855623226, 0.5363908922068079]
+vaild_weight_F1_Macro =  0.5409088885199849
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 17:55:40,473] Trial 40 finished with value: 0.5409088885199849 and parameters: {'n_estimators': 50, 'max_depth': 7, 'learning_rate': 0.2, 'colsample_bytree': 0.4, 'min_child_weight': 4}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8923531380509597, 0.8785342616342983, 0.8533866704427452]
+train_weight_accuracy =  0.869415185142687
+
+ACC_vaild_KFold_list =  [0.7745938735648611, 0.7735210681102465, 0.7789057904025548]
+vaild_weight_accuracy =  0.7764816306200544
+
+F1_Macro_train_KFold_list =  [0.8914791920706546, 0.877475414869469, 0.8521403164701656]
+train_weight_F1_Macro =  0.8683088099701137
+
+F1_Macro_vaild_KFold_list =  [0.5867784890743829, 0.5874324090867986, 0.5856103581492926]
+vaild_weight_F1_Macro =  0.5863579036149417
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 18:06:52,501] Trial 41 finished with value: 0.5863579036149417 and parameters: {'n_estimators': 150, 'max_depth': 9, 'learning_rate': 0.1, 'colsample_bytree': 1.0, 'min_child_weight': 3}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9194103694649379, 0.904693503638172, 0.8799384027187765]
+train_weight_accuracy =  0.8959951696351658
+
+ACC_vaild_KFold_list =  [0.7758324996427041, 0.7752040878293384, 0.7846541726195478]
+vaild_weight_accuracy =  0.7800862331777845
+
+F1_Macro_train_KFold_list =  [0.9188795649246956, 0.9039349262324305, 0.8789211567992694]
+train_weight_F1_Macro =  0.8951642011889163
+
+F1_Macro_vaild_KFold_list =  [0.584366230250566, 0.5861481659476542, 0.5884411809385763]
+vaild_weight_F1_Macro =  0.5868491895188432
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 18:19:14,344] Trial 42 finished with value: 0.5868491895188432 and parameters: {'n_estimators': 150, 'max_depth': 10, 'learning_rate': 0.1, 'colsample_bytree': 1.0, 'min_child_weight': 3}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8774493968364837, 0.8609223682144166, 0.8391543944114037]
+train_weight_accuracy =  0.8541701384684269
+
+ACC_vaild_KFold_list =  [0.7650183411938449, 0.7609938491702019, 0.7646524918060341]
+vaild_weight_accuracy =  0.7638292934940287
+
+F1_Macro_train_KFold_list =  [0.876401727242721, 0.8595951987292475, 0.8376928217880566]
+train_weight_F1_Macro =  0.8528456423870204
+
+F1_Macro_vaild_KFold_list =  [0.5815051574385783, 0.5814256365449556, 0.5786116277862398]
+vaild_weight_F1_Macro =  0.5800385123890033
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 18:31:47,559] Trial 43 finished with value: 0.5800385123890033 and parameters: {'n_estimators': 150, 'max_depth': 10, 'learning_rate': 0.05, 'colsample_bytree': 1.0, 'min_child_weight': 2}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8951906986219642, 0.8801486677485212, 0.8567709808364014]
+train_weight_accuracy =  0.8722203320108219
+
+ACC_vaild_KFold_list =  [0.7703777809537421, 0.7692961680937633, 0.7680981595092025]
+vaild_weight_accuracy =  0.7689675670164776
+
+F1_Macro_train_KFold_list =  [0.8943878449353653, 0.8791500553322071, 0.8555921003311873]
+train_weight_F1_Macro =  0.8711805252324867
+
+F1_Macro_vaild_KFold_list =  [0.581139286678183, 0.5865070991654509, 0.5803352677823067]
+vaild_weight_F1_Macro =  0.5820792303520619
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 18:39:23,521] Trial 44 finished with value: 0.5820792303520619 and parameters: {'n_estimators': 100, 'max_depth': 10, 'learning_rate': 0.1, 'colsample_bytree': 0.8, 'min_child_weight': 4}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8947861643456876, 0.8769177616081244, 0.8534916926272067]
+train_weight_accuracy =  0.8696718278020563
+
+ACC_vaild_KFold_list =  [0.7775713400981373, 0.7757419601106976, 0.7853853264980251]
+vaild_weight_accuracy =  0.7810209883012212
+
+F1_Macro_train_KFold_list =  [0.8938937357433392, 0.8757437546301219, 0.8521585744702289]
+train_weight_F1_Macro =  0.8684886598284798
+
+F1_Macro_vaild_KFold_list =  [0.583989589712685, 0.586145117842357, 0.5893911480611743]
+vaild_weight_F1_Macro =  0.5872292509193477
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 18:49:17,218] Trial 45 finished with value: 0.5872292509193477 and parameters: {'n_estimators': 150, 'max_depth': 8, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 3}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9050886919573348, 0.8873831335392347, 0.8639773907297271]
+train_weight_accuracy =  0.8801066517390059
+
+ACC_vaild_KFold_list =  [0.7809775618122052, 0.7804440048929027, 0.7887133372552315]
+vaild_weight_accuracy =  0.7847120603038927
+
+F1_Macro_train_KFold_list =  [0.9043008909691785, 0.8863452023640546, 0.8626373520002165]
+train_weight_F1_Macro =  0.8789801993334165
+
+F1_Macro_vaild_KFold_list =  [0.5800978716592544, 0.5853492363138686, 0.5885016788814549]
+vaild_weight_F1_Macro =  0.5856126164340082
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 19:01:16,425] Trial 46 finished with value: 0.5856126164340082 and parameters: {'n_estimators': 200, 'max_depth': 8, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 0.8, 'min_child_weight': 2}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8090219874565271, 0.7971627493063916, 0.7818063815727367]
+train_weight_accuracy =  0.792449374977098
+
+ACC_vaild_KFold_list =  [0.754894954980706, 0.751468304574517, 0.7493402806958568]
+vaild_weight_accuracy =  0.7512609552367342
+
+F1_Macro_train_KFold_list =  [0.8073643556523041, 0.795406348650037, 0.780025755621103]
+train_weight_F1_Macro =  0.7907055538861367
+
+F1_Macro_vaild_KFold_list =  [0.576698905364206, 0.5756834243103234, 0.5697791674548874]
+vaild_weight_F1_Macro =  0.5729851661460761
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 19:05:48,193] Trial 47 finished with value: 0.5729851661460761 and parameters: {'n_estimators': 100, 'max_depth': 6, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 0.8, 'min_child_weight': 5}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8821233684026717, 0.8683222530492593, 0.8473307844803172]
+train_weight_accuracy =  0.8612767976031412
+
+ACC_vaild_KFold_list =  [0.7772378638464104, 0.7781884114549446, 0.7849567190520211]
+vaild_weight_accuracy =  0.7813349283513493
+
+F1_Macro_train_KFold_list =  [0.8810729711444333, 0.8670453379653132, 0.8459086974802252]
+train_weight_F1_Macro =  0.8599839260175492
+
+F1_Macro_vaild_KFold_list =  [0.5831365496574968, 0.5885664909579773, 0.5878808801477102]
+vaild_weight_F1_Macro =  0.5868662002277236
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 19:14:25,235] Trial 48 finished with value: 0.5868662002277236 and parameters: {'n_estimators': 150, 'max_depth': 7, 'learning_rate': 0.2, 'colsample_bytree': 1.0, 'min_child_weight': 2}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.911663101526462, 0.895323247657436, 0.8686443878032664]
+train_weight_accuracy =  0.8860687811976077
+
+ACC_vaild_KFold_list =  [0.7795007384117002, 0.7770866408140957, 0.7889150348768804]
+vaild_weight_accuracy =  0.7836043622448892
+
+F1_Macro_train_KFold_list =  [0.9109758504918298, 0.8943411856635638, 0.8673846495619191]
+train_weight_F1_Macro =  0.8850215838198079
+
+F1_Macro_vaild_KFold_list =  [0.5839268648327537, 0.5846937950696407, 0.5884124071914227]
+vaild_weight_F1_Macro =  0.5863613685713099
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 19:24:16,465] Trial 49 finished with value: 0.5863613685713099 and parameters: {'n_estimators': 150, 'max_depth': 8, 'learning_rate': 0.2, 'colsample_bytree': 1.0, 'min_child_weight': 3}. Best is trial 17 with value: 0.5874698249122055.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 19:35:49,778] Trial 50 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 19:47:21,337] Trial 51 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 19:58:56,108] Trial 52 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 20:10:29,407] Trial 53 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 20:22:03,145] Trial 54 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8517716564077938, 0.8396524106161336, 0.8196780893042576]
+train_weight_accuracy =  0.8326950614081106
+
+ACC_vaild_KFold_list =  [0.7737363632032775, 0.7718727498286616, 0.7805193713757459]
+vaild_weight_accuracy =  0.7766619639458577
+
+F1_Macro_train_KFold_list =  [0.8503481388910498, 0.838164019400241, 0.8181407784970919]
+train_weight_F1_Macro =  0.8311984288213686
+
+F1_Macro_vaild_KFold_list =  [0.5879851699247476, 0.5859766558618362, 0.5887544618745597]
+vaild_weight_F1_Macro =  0.5878676873839258
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 20:31:57,272] Trial 55 finished with value: 0.5878676873839258 and parameters: {'n_estimators': 200, 'max_depth': 6, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8517716564077938, 0.8396524106161336, 0.8196780893042576]
+train_weight_accuracy =  0.8326950614081106
+
+ACC_vaild_KFold_list =  [0.7737363632032775, 0.7718727498286616, 0.7805193713757459]
+vaild_weight_accuracy =  0.7766619639458577
+
+F1_Macro_train_KFold_list =  [0.8503481388910498, 0.838164019400241, 0.8181407784970919]
+train_weight_F1_Macro =  0.8311984288213686
+
+F1_Macro_vaild_KFold_list =  [0.5879851699247476, 0.5859766558618362, 0.5887544618745597]
+vaild_weight_F1_Macro =  0.5878676873839258
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 20:41:53,433] Trial 56 finished with value: 0.5878676873839258 and parameters: {'n_estimators': 200, 'max_depth': 6, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 20:53:26,341] Trial 57 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.894876384220253, 0.8808040621891849, 0.8584713962050411]
+train_weight_accuracy =  0.8731558097048799
+
+ACC_vaild_KFold_list =  [0.777880996617598, 0.7791687270645187, 0.7909320110933692]
+vaild_weight_accuracy =  0.7847284364672138
+
+F1_Macro_train_KFold_list =  [0.8939507436832157, 0.8795914417141134, 0.8570183079625154]
+train_weight_F1_Macro =  0.8718947003305899
+
+F1_Macro_vaild_KFold_list =  [0.580553248869411, 0.5880750652534662, 0.5921382594822019]
+vaild_weight_F1_Macro =  0.5882262082718202
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 21:07:51,959] Trial 58 finished with value: 0.5882262082718202 and parameters: {'n_estimators': 250, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 21:19:20,992] Trial 59 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9120676358027386, 0.8960309898968748, 0.8714469460964788]
+train_weight_accuracy =  0.8877481294731427
+
+ACC_vaild_KFold_list =  [0.7797865751988947, 0.779559118236473, 0.7895369358769645]
+vaild_weight_accuracy =  0.7846048912973242
+
+F1_Macro_train_KFold_list =  [0.9113838719074332, 0.8950995155440513, 0.8701816995943886]
+train_weight_F1_Macro =  0.8867116966600654
+
+F1_Macro_vaild_KFold_list =  [0.5814028548936467, 0.5868523005186194, 0.58926820304729]
+vaild_weight_F1_Macro =  0.5866978903767115
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 21:32:28,883] Trial 60 finished with value: 0.5866978903767115 and parameters: {'n_estimators': 200, 'max_depth': 8, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 21:43:58,170] Trial 61 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 21:55:26,974] Trial 62 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8517716564077938, 0.8396524106161336, 0.8196780893042576]
+train_weight_accuracy =  0.8326950614081106
+
+ACC_vaild_KFold_list =  [0.7737363632032775, 0.7718727498286616, 0.7805193713757459]
+vaild_weight_accuracy =  0.7766619639458577
+
+F1_Macro_train_KFold_list =  [0.8503481388910498, 0.838164019400241, 0.8181407784970919]
+train_weight_F1_Macro =  0.8311984288213686
+
+F1_Macro_vaild_KFold_list =  [0.5879851699247476, 0.5859766558618362, 0.5887544618745597]
+vaild_weight_F1_Macro =  0.5878676873839258
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 22:05:18,531] Trial 63 finished with value: 0.5878676873839258 and parameters: {'n_estimators': 200, 'max_depth': 6, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.894876384220253, 0.8808040621891849, 0.8584713962050411]
+train_weight_accuracy =  0.8731558097048799
+
+ACC_vaild_KFold_list =  [0.777880996617598, 0.7791687270645187, 0.7909320110933692]
+vaild_weight_accuracy =  0.7847284364672138
+
+F1_Macro_train_KFold_list =  [0.8939507436832157, 0.8795914417141134, 0.8570183079625154]
+train_weight_F1_Macro =  0.8718947003305899
+
+F1_Macro_vaild_KFold_list =  [0.580553248869411, 0.5880750652534662, 0.5921382594822019]
+vaild_weight_F1_Macro =  0.5882262082718202
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 22:19:37,009] Trial 64 finished with value: 0.5882262082718202 and parameters: {'n_estimators': 250, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 22:31:06,345] Trial 65 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8270455901398408, 0.814445898549966, 0.7984010667421882]
+train_weight_accuracy =  0.8095734055435457
+
+ACC_vaild_KFold_list =  [0.7652565385165071, 0.7639347959989242, 0.7662828809143626]
+vaild_weight_accuracy =  0.7654392740860392
+
+F1_Macro_train_KFold_list =  [0.8255420221420241, 0.8128397139732755, 0.7969265379600111]
+train_weight_F1_Macro =  0.8080587030088304
+
+F1_Macro_vaild_KFold_list =  [0.5855358150951988, 0.5827290839976509, 0.5796878294044026]
+vaild_weight_F1_Macro =  0.5819101394754137
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 22:40:59,448] Trial 66 finished with value: 0.5819101394754137 and parameters: {'n_estimators': 200, 'max_depth': 6, 'learning_rate': 0.1, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9120676358027386, 0.8960309898968748, 0.8714469460964788]
+train_weight_accuracy =  0.8877481294731427
+
+ACC_vaild_KFold_list =  [0.7797865751988947, 0.779559118236473, 0.7895369358769645]
+vaild_weight_accuracy =  0.7846048912973242
+
+F1_Macro_train_KFold_list =  [0.9113838719074332, 0.8950995155440513, 0.8701816995943886]
+train_weight_F1_Macro =  0.8867116966600654
+
+F1_Macro_vaild_KFold_list =  [0.5814028548936467, 0.5868523005186194, 0.58926820304729]
+vaild_weight_F1_Macro =  0.5866978903767115
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 22:54:07,326] Trial 67 finished with value: 0.5866978903767115 and parameters: {'n_estimators': 200, 'max_depth': 8, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9235954075173528, 0.9075223786839763, 0.883746341923912]
+train_weight_accuracy =  0.8996526175122883
+
+ACC_vaild_KFold_list =  [0.7795721976084988, 0.780253146986614, 0.7911337087150181]
+vaild_weight_accuracy =  0.7855231905062873
+
+F1_Macro_train_KFold_list =  [0.9230687252762966, 0.9067258268612646, 0.8826265630448468]
+train_weight_F1_Macro =  0.8987619195568137
+
+F1_Macro_vaild_KFold_list =  [0.5819271341756739, 0.5836833639390355, 0.5890596239557089]
+vaild_weight_F1_Macro =  0.5859324365065318
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 23:10:29,322] Trial 68 finished with value: 0.5859324365065318 and parameters: {'n_estimators': 250, 'max_depth': 8, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 23:21:58,989] Trial 69 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8817537579488075, 0.8676668586085955, 0.8462699424148022]
+train_weight_accuracy =  0.8604901253467518
+
+ACC_vaild_KFold_list =  [0.7785955885855843, 0.7785441011893918, 0.789747037566182]
+vaild_weight_accuracy =  0.784158441226835
+
+F1_Macro_train_KFold_list =  [0.8806090821157145, 0.8663354484873504, 0.8447299890884279]
+train_weight_F1_Macro =  0.8591011271949802
+
+F1_Macro_vaild_KFold_list =  [0.5828645610455131, 0.5858504210045309, 0.5907640656651086]
+vaild_weight_F1_Macro =  0.5875607783450654
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 23:34:12,240] Trial 70 finished with value: 0.5875607783450654 and parameters: {'n_estimators': 250, 'max_depth': 6, 'learning_rate': 0.2, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 23:45:41,699] Trial 71 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-30 23:57:09,700] Trial 72 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 00:08:39,501] Trial 73 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9120676358027386, 0.8960309898968748, 0.8714469460964788]
+train_weight_accuracy =  0.8877481294731427
+
+ACC_vaild_KFold_list =  [0.7797865751988947, 0.779559118236473, 0.7895369358769645]
+vaild_weight_accuracy =  0.7846048912973242
+
+F1_Macro_train_KFold_list =  [0.9113838719074332, 0.8950995155440513, 0.8701816995943886]
+train_weight_F1_Macro =  0.8867116966600654
+
+F1_Macro_vaild_KFold_list =  [0.5814028548936467, 0.5868523005186194, 0.58926820304729]
+vaild_weight_F1_Macro =  0.5866978903767115
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 00:21:46,937] Trial 74 finished with value: 0.5866978903767115 and parameters: {'n_estimators': 200, 'max_depth': 8, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8997395264911745, 0.8848557818143747, 0.8620279901821958]
+train_weight_accuracy =  0.8771628221674852
+
+ACC_vaild_KFold_list =  [0.7780953742079939, 0.7804266541741491, 0.7912681737961174]
+vaild_weight_accuracy =  0.7852645939935945
+
+F1_Macro_train_KFold_list =  [0.8988576553422547, 0.8837227042753886, 0.8606143326630715]
+train_weight_F1_Macro =  0.8759522562359465
+
+F1_Macro_vaild_KFold_list =  [0.5802509350820009, 0.5866271692773128, 0.5913189177004983]
+vaild_weight_F1_Macro =  0.5873789849400776
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 00:33:14,469] Trial 75 finished with value: 0.5873789849400776 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.2, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.7985070065918715, 0.7865738365701722, 0.77724204663457]
+train_weight_accuracy =  0.7848912341077959
+
+ACC_vaild_KFold_list =  [0.7542280024772522, 0.7524572955434679, 0.7533658290612657]
+vaild_weight_accuracy =  0.7533542390358129
+
+F1_Macro_train_KFold_list =  [0.796808809487405, 0.7848532215809331, 0.7755828636052681]
+train_weight_F1_Macro =  0.7832069395697185
+
+F1_Macro_vaild_KFold_list =  [0.5750775894319786, 0.5787813295171903, 0.5721799474587083]
+vaild_weight_F1_Macro =  0.5745547034666463
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 00:41:26,710] Trial 76 finished with value: 0.5745547034666463 and parameters: {'n_estimators': 200, 'max_depth': 5, 'learning_rate': 0.1, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8632615939814613, 0.8509616290634979, 0.8306723779854621]
+train_weight_accuracy =  0.8438919947539709
+
+ACC_vaild_KFold_list =  [0.7760468772331, 0.7749872038449193, 0.7854105387007312]
+vaild_weight_accuracy =  0.7804637896198704
+
+F1_Macro_train_KFold_list =  [0.8619165983560148, 0.84952535699313, 0.8290568940342403]
+train_weight_F1_Macro =  0.8423889358544063
+
+F1_Macro_vaild_KFold_list =  [0.5873347366977362, 0.585269982130448, 0.5896255741057729]
+vaild_weight_F1_Macro =  0.5879639667599326
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 00:53:39,113] Trial 77 finished with value: 0.5879639667599326 and parameters: {'n_estimators': 250, 'max_depth': 6, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8849551083366074, 0.868919017955295, 0.845065137354857]
+train_weight_accuracy =  0.8610011002504041
+
+ACC_vaild_KFold_list =  [0.7776666190272021, 0.7745534358760812, 0.7825195394570972]
+vaild_weight_accuracy =  0.7793147834543694
+
+F1_Macro_train_KFold_list =  [0.8839270794812883, 0.8677409235480156, 0.8437233778741777]
+train_weight_F1_Macro =  0.8597786896944148
+
+F1_Macro_vaild_KFold_list =  [0.5840661192658301, 0.5861041934693397, 0.5885014552449672]
+vaild_weight_F1_Macro =  0.5867933058062761
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 01:06:50,276] Trial 78 finished with value: 0.5867933058062761 and parameters: {'n_estimators': 200, 'max_depth': 8, 'learning_rate': 0.1, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 01:18:20,186] Trial 79 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8817537579488075, 0.8676668586085955, 0.8462699424148022]
+train_weight_accuracy =  0.8604901253467518
+
+ACC_vaild_KFold_list =  [0.7785955885855843, 0.7785441011893918, 0.789747037566182]
+vaild_weight_accuracy =  0.784158441226835
+
+F1_Macro_train_KFold_list =  [0.8806090821157145, 0.8663354484873504, 0.8447299890884279]
+train_weight_F1_Macro =  0.8591011271949802
+
+F1_Macro_vaild_KFold_list =  [0.5828645610455131, 0.5858504210045309, 0.5907640656651086]
+vaild_weight_F1_Macro =  0.5875607783450654
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 01:30:33,347] Trial 80 finished with value: 0.5875607783450654 and parameters: {'n_estimators': 250, 'max_depth': 6, 'learning_rate': 0.2, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 01:42:01,520] Trial 81 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 01:53:30,728] Trial 82 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 02:05:01,275] Trial 83 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9120676358027386, 0.8960309898968748, 0.8714469460964788]
+train_weight_accuracy =  0.8877481294731427
+
+ACC_vaild_KFold_list =  [0.7797865751988947, 0.779559118236473, 0.7895369358769645]
+vaild_weight_accuracy =  0.7846048912973242
+
+F1_Macro_train_KFold_list =  [0.9113838719074332, 0.8950995155440513, 0.8701816995943886]
+train_weight_F1_Macro =  0.8867116966600654
+
+F1_Macro_vaild_KFold_list =  [0.5814028548936467, 0.5868523005186194, 0.58926820304729]
+vaild_weight_F1_Macro =  0.5866978903767115
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 02:18:08,565] Trial 84 finished with value: 0.5866978903767115 and parameters: {'n_estimators': 200, 'max_depth': 8, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 02:29:38,041] Trial 85 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8517716564077938, 0.8396524106161336, 0.8196780893042576]
+train_weight_accuracy =  0.8326950614081106
+
+ACC_vaild_KFold_list =  [0.7737363632032775, 0.7718727498286616, 0.7805193713757459]
+vaild_weight_accuracy =  0.7766619639458577
+
+F1_Macro_train_KFold_list =  [0.8503481388910498, 0.838164019400241, 0.8181407784970919]
+train_weight_F1_Macro =  0.8311984288213686
+
+F1_Macro_vaild_KFold_list =  [0.5879851699247476, 0.5859766558618362, 0.5887544618745597]
+vaild_weight_F1_Macro =  0.5878676873839258
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 02:39:44,064] Trial 86 finished with value: 0.5878676873839258 and parameters: {'n_estimators': 200, 'max_depth': 6, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8849551083366074, 0.868919017955295, 0.845065137354857]
+train_weight_accuracy =  0.8610011002504041
+
+ACC_vaild_KFold_list =  [0.7776666190272021, 0.7745534358760812, 0.7825195394570972]
+vaild_weight_accuracy =  0.7793147834543694
+
+F1_Macro_train_KFold_list =  [0.8839270794812883, 0.8677409235480156, 0.8437233778741777]
+train_weight_F1_Macro =  0.8597786896944148
+
+F1_Macro_vaild_KFold_list =  [0.5840661192658301, 0.5861041934693397, 0.5885014552449672]
+vaild_weight_F1_Macro =  0.5867933058062761
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 02:52:54,542] Trial 87 finished with value: 0.5867933058062761 and parameters: {'n_estimators': 200, 'max_depth': 8, 'learning_rate': 0.1, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 03:04:23,897] Trial 88 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8690007421312262, 0.8538721666753913, 0.8357169829132446]
+train_weight_accuracy =  0.8485767186582767
+
+ACC_vaild_KFold_list =  [0.7784050307274546, 0.7773816030329056, 0.7866123203630557]
+vaild_weight_accuracy =  0.7822528186216179
+
+F1_Macro_train_KFold_list =  [0.8677458090294404, 0.8524841753144246, 0.8341662956117532]
+train_weight_F1_Macro =  0.8471406438918427
+
+F1_Macro_vaild_KFold_list =  [0.583510043155955, 0.5851813850501546, 0.5902197660759594]
+vaild_weight_F1_Macro =  0.5872827400895071
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 03:14:11,792] Trial 89 finished with value: 0.5872827400895071 and parameters: {'n_estimators': 200, 'max_depth': 6, 'learning_rate': 0.2, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8680228751036801, 0.8557294665759305, 0.8316258378174266]
+train_weight_accuracy =  0.8467510043286159
+
+ACC_vaild_KFold_list =  [0.7759039588395027, 0.7771733944078634, 0.7825363475922347]
+vaild_weight_accuracy =  0.7795375121079589
+
+F1_Macro_train_KFold_list =  [0.8667561259349885, 0.8543813820944823, 0.8301132061090108]
+train_weight_F1_Macro =  0.8453409800618732
+
+F1_Macro_vaild_KFold_list =  [0.5885696883223133, 0.5876375314633974, 0.5888854306758968]
+vaild_weight_F1_Macro =  0.5884945202843761
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 03:28:31,489] Trial 90 finished with value: 0.5884945202843761 and parameters: {'n_estimators': 250, 'max_depth': 7, 'learning_rate': 0.1, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 03:39:59,945] Trial 91 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 03:51:28,966] Trial 92 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9120676358027386, 0.8960309898968748, 0.8714469460964788]
+train_weight_accuracy =  0.8877481294731427
+
+ACC_vaild_KFold_list =  [0.7797865751988947, 0.779559118236473, 0.7895369358769645]
+vaild_weight_accuracy =  0.7846048912973242
+
+F1_Macro_train_KFold_list =  [0.9113838719074332, 0.8950995155440513, 0.8701816995943886]
+train_weight_F1_Macro =  0.8867116966600654
+
+F1_Macro_vaild_KFold_list =  [0.5814028548936467, 0.5868523005186194, 0.58926820304729]
+vaild_weight_F1_Macro =  0.5866978903767115
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 04:04:37,357] Trial 93 finished with value: 0.5866978903767115 and parameters: {'n_estimators': 200, 'max_depth': 8, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 04:16:05,783] Trial 94 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8531860712154945, 0.8380128775584986, 0.8193618427263287]
+train_weight_accuracy =  0.8324806585566626
+
+ACC_vaild_KFold_list =  [0.7754275641941785, 0.7724453235475279, 0.7811328683082612]
+vaild_weight_accuracy =  0.7775346560895572
+
+F1_Macro_train_KFold_list =  [0.8517491170959474, 0.8365197161007515, 0.8178959757562897]
+train_weight_F1_Macro =  0.8310151961773196
+
+F1_Macro_vaild_KFold_list =  [0.5867427950679329, 0.5851256298718821, 0.5887877053785944]
+vaild_weight_F1_Macro =  0.587360958924251
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 04:25:54,941] Trial 95 finished with value: 0.587360958924251 and parameters: {'n_estimators': 200, 'max_depth': 6, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 2}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8644548245805503, 0.8488384023451814, 0.8289141414141414]
+train_weight_accuracy =  0.8427803774385036
+
+ACC_vaild_KFold_list =  [0.7721166214091754, 0.7744406562041832, 0.779410034456677]
+vaild_weight_accuracy =  0.7763443366316781
+
+F1_Macro_train_KFold_list =  [0.8632028092534201, 0.8474626482156407, 0.8274395049338412]
+train_weight_F1_Macro =  0.8413861168341858
+
+F1_Macro_vaild_KFold_list =  [0.5880443814704952, 0.5905200996436286, 0.5886004961601494]
+vaild_weight_F1_Macro =  0.5889413683586057
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 04:34:33,759] Trial 96 finished with value: 0.5889413683586057 and parameters: {'n_estimators': 150, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9120676358027386, 0.8960309898968748, 0.8714469460964788]
+train_weight_accuracy =  0.8877481294731427
+
+ACC_vaild_KFold_list =  [0.7797865751988947, 0.779559118236473, 0.7895369358769645]
+vaild_weight_accuracy =  0.7846048912973242
+
+F1_Macro_train_KFold_list =  [0.9113838719074332, 0.8950995155440513, 0.8701816995943886]
+train_weight_F1_Macro =  0.8867116966600654
+
+F1_Macro_vaild_KFold_list =  [0.5814028548936467, 0.5868523005186194, 0.58926820304729]
+vaild_weight_F1_Macro =  0.5866978903767115
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 04:47:41,100] Trial 97 finished with value: 0.5866978903767115 and parameters: {'n_estimators': 200, 'max_depth': 8, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 04:59:09,783] Trial 98 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.830945416975888, 0.8174653195833115, 0.8026939960351175]
+train_weight_accuracy =  0.8134496821573587
+
+ACC_vaild_KFold_list =  [0.7589443094659616, 0.7587816325291276, 0.7603748214135642]
+vaild_weight_accuracy =  0.7596188962055543
+
+F1_Macro_train_KFold_list =  [0.8293498393484414, 0.8157206829474962, 0.8007176696351819]
+train_weight_F1_Macro =  0.8116264653915753
+
+F1_Macro_vaild_KFold_list =  [0.5684855203472725, 0.5745593216096999, 0.5700505710527357]
+vaild_weight_F1_Macro =  0.5707864960156109
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 05:08:00,586] Trial 99 finished with value: 0.5707864960156109 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 0.4, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.6611166892216354, 0.6590210961629064, 0.6571674690833569]
+train_weight_accuracy =  0.6586181808878139
+
+ACC_vaild_KFold_list =  [0.6344385689104854, 0.6285905143620575, 0.6268509958820069]
+vaild_weight_accuracy =  0.6291827687591391
+
+F1_Macro_train_KFold_list =  [0.6551578431830551, 0.6530772663111769, 0.6512515899263909]
+train_weight_F1_Macro =  0.6526845723367535
+
+F1_Macro_vaild_KFold_list =  [0.49380719802363887, 0.4909464749694482, 0.481721245413393]
+vaild_weight_F1_Macro =  0.48704904095496826
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 05:09:22,792] Trial 100 finished with value: 0.48704904095496826 and parameters: {'n_estimators': 150, 'max_depth': 1, 'learning_rate': 0.2, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 05:20:50,730] Trial 101 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 05:32:24,379] Trial 102 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9120676358027386, 0.8960309898968748, 0.8714469460964788]
+train_weight_accuracy =  0.8877481294731427
+
+ACC_vaild_KFold_list =  [0.7797865751988947, 0.779559118236473, 0.7895369358769645]
+vaild_weight_accuracy =  0.7846048912973242
+
+F1_Macro_train_KFold_list =  [0.9113838719074332, 0.8950995155440513, 0.8701816995943886]
+train_weight_F1_Macro =  0.8867116966600654
+
+F1_Macro_vaild_KFold_list =  [0.5814028548936467, 0.5868523005186194, 0.58926820304729]
+vaild_weight_F1_Macro =  0.5866978903767115
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 05:45:29,827] Trial 103 finished with value: 0.5866978903767115 and parameters: {'n_estimators': 200, 'max_depth': 8, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 05:56:57,610] Trial 104 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8517716564077938, 0.8396524106161336, 0.8196780893042576]
+train_weight_accuracy =  0.8326950614081106
+
+ACC_vaild_KFold_list =  [0.7737363632032775, 0.7718727498286616, 0.7805193713757459]
+vaild_weight_accuracy =  0.7766619639458577
+
+F1_Macro_train_KFold_list =  [0.8503481388910498, 0.838164019400241, 0.8181407784970919]
+train_weight_F1_Macro =  0.8311984288213686
+
+F1_Macro_vaild_KFold_list =  [0.5879851699247476, 0.5859766558618362, 0.5887544618745597]
+vaild_weight_F1_Macro =  0.5878676873839258
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 06:06:48,943] Trial 105 finished with value: 0.5878676873839258 and parameters: {'n_estimators': 200, 'max_depth': 6, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 06:18:17,326] Trial 106 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8632615939814613, 0.8509616290634979, 0.8306723779854621]
+train_weight_accuracy =  0.8438919947539709
+
+ACC_vaild_KFold_list =  [0.7760468772331, 0.7749872038449193, 0.7854105387007312]
+vaild_weight_accuracy =  0.7804637896198704
+
+F1_Macro_train_KFold_list =  [0.8619165983560148, 0.84952535699313, 0.8290568940342403]
+train_weight_F1_Macro =  0.8423889358544063
+
+F1_Macro_vaild_KFold_list =  [0.5873347366977362, 0.585269982130448, 0.5896255741057729]
+vaild_weight_F1_Macro =  0.5879639667599326
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 06:30:30,707] Trial 107 finished with value: 0.5879639667599326 and parameters: {'n_estimators': 250, 'max_depth': 6, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8208029568836309, 0.8081704444328116, 0.79361134711602]
+train_weight_accuracy =  0.8040490238871206
+
+ACC_vaild_KFold_list =  [0.7669715592396742, 0.768177046734161, 0.7671653080090763]
+vaild_weight_accuracy =  0.7673698054979969
+
+F1_Macro_train_KFold_list =  [0.8191298744493732, 0.8064842232202851, 0.7920449297280466]
+train_weight_F1_Macro =  0.8024259892814378
+
+F1_Macro_vaild_KFold_list =  [0.5855457273012146, 0.5848159915144147, 0.5796950474432295]
+vaild_weight_F1_Macro =  0.5824379534255221
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 06:38:40,286] Trial 108 finished with value: 0.5824379534255221 and parameters: {'n_estimators': 200, 'max_depth': 5, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 2}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 06:50:08,294] Trial 109 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.9083540693528906, 0.8951012929906298, 0.8712841027093363]
+train_weight_accuracy =  0.8865058919405483
+
+ACC_vaild_KFold_list =  [0.7785003096565195, 0.7790646227519975, 0.789747037566182]
+vaild_weight_accuracy =  0.7842647518852203
+
+F1_Macro_train_KFold_list =  [0.907599828537772, 0.8941192922309714, 0.870008449974667]
+train_weight_F1_Macro =  0.8854340051795193
+
+F1_Macro_vaild_KFold_list =  [0.5801616187161814, 0.5866300006577967, 0.5901419008816575]
+vaild_weight_F1_Macro =  0.5867688552843233
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 06:59:55,761] Trial 110 finished with value: 0.5867688552843233 and parameters: {'n_estimators': 150, 'max_depth': 8, 'learning_rate': 0.2, 'colsample_bytree': 1.0, 'min_child_weight': 5}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 07:11:24,244] Trial 111 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 07:22:52,539] Trial 112 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 07:34:20,940] Trial 113 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 07:45:48,873] Trial 114 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8517716564077938, 0.8396524106161336, 0.8196780893042576]
+train_weight_accuracy =  0.8326950614081106
+
+ACC_vaild_KFold_list =  [0.7737363632032775, 0.7718727498286616, 0.7805193713757459]
+vaild_weight_accuracy =  0.7766619639458577
+
+F1_Macro_train_KFold_list =  [0.8503481388910498, 0.838164019400241, 0.8181407784970919]
+train_weight_F1_Macro =  0.8311984288213686
+
+F1_Macro_vaild_KFold_list =  [0.5879851699247476, 0.5859766558618362, 0.5887544618745597]
+vaild_weight_F1_Macro =  0.5878676873839258
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 07:55:38,708] Trial 115 finished with value: 0.5878676873839258 and parameters: {'n_estimators': 200, 'max_depth': 6, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8829062440884154, 0.8674365282939852, 0.8455371471726612]
+train_weight_accuracy =  0.8603542666819307
+
+ACC_vaild_KFold_list =  [0.7763803534848268, 0.7785701272675221, 0.7872258172955711]
+vaild_weight_accuracy =  0.7823505288358727
+
+F1_Macro_train_KFold_list =  [0.8818250247254966, 0.8661405061420397, 0.8440485064476689]
+train_weight_F1_Macro =  0.8590156359407186
+
+F1_Macro_vaild_KFold_list =  [0.5849307361154825, 0.5898732423829143, 0.5918316338775419]
+vaild_weight_F1_Macro =  0.5896168115633702
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 08:07:07,317] Trial 116 finished with value: 0.5896168115633702 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.854478252644752, 0.841727477359577, 0.8190786368356462]
+train_weight_accuracy =  0.8335907509189053
+
+ACC_vaild_KFold_list =  [0.7724500976609023, 0.77171659335988, 0.7738129254559206]
+vaild_weight_accuracy =  0.7729481354831559
+
+F1_Macro_train_KFold_list =  [0.8530820549106595, 0.8403225610358331, 0.8175902221487694]
+train_weight_F1_Macro =  0.8321462650610079
+
+F1_Macro_vaild_KFold_list =  [0.5898092020637303, 0.5861395699713385, 0.5846101155086894]
+vaild_weight_F1_Macro =  0.5862922507631119
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 08:18:38,164] Trial 117 finished with value: 0.5862922507631119 and parameters: {'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.1, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+ACC_train_KFold_list =  [0.8517716564077938, 0.8396524106161336, 0.8196780893042576]
+train_weight_accuracy =  0.8326950614081106
+
+ACC_vaild_KFold_list =  [0.7737363632032775, 0.7718727498286616, 0.7805193713757459]
+vaild_weight_accuracy =  0.7766619639458577
+
+F1_Macro_train_KFold_list =  [0.8503481388910498, 0.838164019400241, 0.8181407784970919]
+train_weight_F1_Macro =  0.8311984288213686
+
+F1_Macro_vaild_KFold_list =  [0.5879851699247476, 0.5859766558618362, 0.5887544618745597]
+vaild_weight_F1_Macro =  0.5878676873839258
+-------------------------
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+[I 2023-10-31 08:28:27,390] Trial 118 finished with value: 0.5878676873839258 and parameters: {'n_estimators': 200, 'max_depth': 6, 'learning_rate': 0.15000000000000002, 'colsample_bytree': 1.0, 'min_child_weight': 1}. Best is trial 50 with value: 0.5896168115633702.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+USE SMOTE Fit Imbalanced Data
+USE SMOTE Fit Imbalanced Data
+Traceback (most recent call last):
+  File "XGBoost_for_events_1 parameter tuning.py", line 142, in <module>
+    study.optimize(objective, n_trials = 500)
+  File "C:\Users\USER\anaconda3\envs\test\lib\site-packages\optuna\study\study.py", line 400, in optimize
+    _optimize(
+  File "C:\Users\USER\anaconda3\envs\test\lib\site-packages\optuna\study\_optimize.py", line 66, in _optimize
+    _optimize_sequential(
+  File "C:\Users\USER\anaconda3\envs\test\lib\site-packages\optuna\study\_optimize.py", line 163, in _optimize_sequential
+    trial = _run_trial(study, func, catch)
+  File "C:\Users\USER\anaconda3\envs\test\lib\site-packages\optuna\study\_optimize.py", line 213, in _run_trial
+    value_or_values = func(trial)
+  File "XGBoost_for_events_1 parameter tuning.py", line 138, in objective
+    return Kold_XGBClassifier_SMOTE(feature = df_train_year_feature, label = df_train_year_label, parameter = params)
+  File "XGBoost_for_events_1 parameter tuning.py", line 89, in Kold_XGBClassifier_SMOTE
+    xgboostModel.fit(feature_train, label_train)
+  File "C:\Users\USER\anaconda3\envs\test\lib\site-packages\xgboost\core.py", line 620, in inner_f
+    return func(**kwargs)
+  File "C:\Users\USER\anaconda3\envs\test\lib\site-packages\xgboost\sklearn.py", line 1516, in fit
+    self._Booster = train(
+  File "C:\Users\USER\anaconda3\envs\test\lib\site-packages\xgboost\core.py", line 620, in inner_f
+    return func(**kwargs)
+  File "C:\Users\USER\anaconda3\envs\test\lib\site-packages\xgboost\training.py", line 185, in train
+    bst.update(dtrain, i, obj)
+  File "C:\Users\USER\anaconda3\envs\test\lib\site-packages\xgboost\core.py", line 1918, in update
+    _check_call(_LIB.XGBoosterUpdateOneIter(self.handle,
+KeyboardInterrupt

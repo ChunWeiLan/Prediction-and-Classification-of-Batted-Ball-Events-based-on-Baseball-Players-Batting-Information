@@ -1,0 +1,45 @@
+
+(test) C:\Users\USER\Desktop\Prediction-and-Classification-of-Batted-Ball-Events-based-on-Baseball-Players-Batting-Information>python XGBoost_for_events_3_Final_Model_analysis.py
+data_2019to2022 Dataframe feature shape (387121, 6)
+data_2019to2022 Dataframe label shape (387121,)
+
+data_2019to2022 events percentage
+
+0    246749
+1     88947
+2     28175
+4     20838
+3      2412
+Name: events, dtype: int64
+data_2019to2022 events count
+
+0    0.637395
+1    0.229765
+2    0.072781
+4    0.053828
+3    0.006231
+Name: events, dtype: float64
+USE SMOTE Fit Imbalanced Data
+Train Acc: 0.8091475275172362
+Train Macro F1 Score: 0.6563564168945446
+Train weighted F1 Score: 0.8098716717186629
+Test Acc: 0.7918299439227079
+Test Macro F1 Score: 0.600444750969972
+Test weighted F1 Score: 0.7939910950281522
+[[64693  6844  2428   421  1360]
+ [ 6865 18515  1617   125    70]
+ [ 1579   862  4956   370   850]
+ [  196    69   254   102   129]
+ [  305     2   260    43  5493]]
+C:\Users\USER\anaconda3\envs\test\lib\site-packages\sklearn\utils\deprecation.py:87: FutureWarning: Function plot_confusion_matrix is deprecated; Function `plot_confusion_matrix` is deprecated in 1.0 and will be removed in 1.2. Use one of the class methods: ConfusionMatrixDisplay.from_predictions or ConfusionMatrixDisplay.from_estimator.
+  warnings.warn(msg, category=FutureWarning)
+[[8.78527391e-01 2.60307318e-01 2.55176038e-01 3.96795476e-01
+  1.72108327e-01]
+ [9.32263234e-02 7.04206603e-01 1.69942197e-01 1.17813384e-01
+  8.85851683e-03]
+ [2.14427334e-02 3.27856382e-02 5.20861797e-01 3.48727615e-01
+  1.07567704e-01]
+ [2.66166925e-03 2.62437243e-03 2.66946926e-02 9.61357210e-02
+  1.63249810e-02]
+ [4.14188327e-03 7.60687662e-05 2.73252759e-02 4.05278040e-02
+  6.95140471e-01]]
